@@ -1,0 +1,8 @@
+{
+  "label": "教程 - 自托管",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "先从 Docker 自托管开始，再了解 LabNow 提供的各类镜像。"
+  }
+}

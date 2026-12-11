@@ -7,6 +7,8 @@ date: 2025-04-13
 ---
 This post summarizes our practices, experience, and philosophy for using containers in development and DevOps.
 
+<!-- truncate -->
+
 ## A. Our Philosophy for Using Containers
 
 Since container technology became widely adopted in software development and application delivery, it has introduced clear improvements over traditional approaches in several areas.

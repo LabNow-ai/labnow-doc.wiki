@@ -7,6 +7,8 @@ tags: [LabNow]
 ---
 Welcome to LabNow!
 
+<!-- truncate -->
+
 ***
 
 We aim at providing a set of foundation building blocks helping AI and Software Engineers for their AI/Data and development work.

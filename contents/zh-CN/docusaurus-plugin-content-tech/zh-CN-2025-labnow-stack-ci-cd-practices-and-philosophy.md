@@ -7,6 +7,8 @@ date: 2025-05-28
 ---
 本文简单介绍了我们进行CI/CD的思路、实践、理念。
 
+<!-- truncate -->
+
 ## 我们的 CI/CD 理念
 
 过去几年中，我们的团队尝试了包括但不限于 Travis、GitLab 运行器等 CI/CD 工具。直到最近，我们选择了 GitHub Actions 作为当前的选择。

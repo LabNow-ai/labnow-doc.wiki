@@ -7,6 +7,8 @@ date: 2025-05-28
 ---
 In this brief blog, we will introduce the CI/CD philosophy, and our practices.
 
+<!-- truncate -->
+
 ## Our CI/CD Philosophy
 
 Back to years ago, our team has tried CI/CD tools including but not limited to travis, GitLab runners, etc. Until recently, we adopted GitHub actions as our current choice.
